@@ -1,0 +1,15 @@
+pandas
+numpy
+rdkit-pypi
+scikit-learn
+matplotlib
+seaborn
+umap-learn
+torch
+transformers
+# For GNN support:
+torch-geometric
+# You may also need PyG dependencies matching your torch/cuda version:
+# torch-scatter, torch-sparse, torch-cluster, torch-spline-conv
+# Optional experiment tracking:
+wandb
